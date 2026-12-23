@@ -107,9 +107,29 @@ On macOS, `AVAudioEngine` always binds its underlying `AUHAL` to `CADefaultDevic
 
 ---
 
-## Build & Run
+## Quick Start
+
+### Option 1: Let Your AI Agent Install Everything
+
+Copy and paste this into Claude Code, Cursor, Codex, Antigravity, or any local coding agent:
+
+```text
+Install and set up Murmur from https://github.com/ferremek/murmur on my Mac:
+1. Verify I'm on Apple Silicon with macOS 26+ and a Swift 6 / Xcode toolchain (`sw_vers`, `uname -m`, `swift --version`). If anything is missing, tell me clearly what to install first.
+2. Clone https://github.com/ferremek/murmur.git into ~/Code/murmur (or pull latest if it already exists).
+3. Run `swift test` to verify all unit tests pass.
+4. Build, code-sign, and install `/Applications/Murmur.app` by running `./scripts/build_app.sh release`.
+5. Launch `/Applications/Murmur.app` and verify it is running in the menu bar.
+6. Check `defaults read com.apple.HIToolbox AppleFnUsageType` — if it is not `0` ("Do Nothing"), offer to set it to `0` so pressing Fn/Globe doesn't trigger the emoji picker or input-source switcher.
+7. Walk me through granting Microphone and Accessibility permissions in Murmur's onboarding and optionally installing the on-device Parakeet TDT v3 Neural Engine model in Settings.
+```
+
+### Option 2: Manual Build & Run
 
 ```bash
+git clone https://github.com/ferremek/murmur.git
+cd murmur
+
 # Build release binary, generate .icns, sign bundle, and install to /Applications/Murmur.app
 ./scripts/build_app.sh release
 
