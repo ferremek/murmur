@@ -14,6 +14,11 @@ Sub-200ms local Neural Engine transcription. Zero Electron. Zero Bluetooth audio
 [![Apple Neural Engine](https://img.shields.io/badge/Inference-Apple%20Neural%20Engine-10B981?style=flat-square)](https://developer.apple.com/machine-learning/core-ml/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square)](LICENSE)
 
+<br />
+<br />
+
+<img src="assets/screenshot-hud.png" alt="Murmur Menu Bar Popover, Live FFT Waveform Pill, Hands-Free Mode, and No-Input Copy Card" width="900" />
+
 </div>
 
 ---
@@ -28,6 +33,10 @@ Most voice-typing tools suffer from the same four failure modes: heavy Electron 
 - **Double-tap `Fn`** — Hands-free lock. Recording starts seamlessly on tap 1 so the opening syllable is never lost; tap `Fn` again to finish or `Esc` to cancel.
 - **Smart Combo Protection** — `Fn + Delete`, `Fn + Arrows`, or `Fn + F-keys` cancel capture immediately so native macOS shortcuts remain undisturbed.
 - **No-Input Pop-up Fallback** — If no editable field is focused (Finder, Desktop, read-only page), a floating editable card opens with `⌘C` one-click copy instead of failing silently.
+
+<div align="center">
+  <img src="assets/screenshot-studio.png" alt="Murmur Companion Studio Dashboard" width="900" />
+</div>
 
 ---
 

@@ -25,6 +25,13 @@ public final class PermissionsManager: ObservableObject {
         }
     }
 
+    /// Deterministic initializer for SwiftUI previews and automated UI snapshots without TCC polling.
+    public init(previewGranted: Bool) {
+        self.microphoneGranted = previewGranted
+        self.accessibilityGranted = previewGranted
+        self.speechRecognitionGranted = previewGranted
+    }
+
     public func refresh() {
         microphoneGranted = AVCaptureDevice.authorizationStatus(for: .audio) == .authorized
         accessibilityGranted = AXIsProcessTrusted()
